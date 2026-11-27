@@ -44,8 +44,16 @@
     <div class="crosshair" id="crosshair"><i></i><i></i></div>
     <div class="ability-toast" id="ability-toast">TIME SKIP</div>
     <div class="controls-hint"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> MOVE</span><span><kbd>F</kbd> STAND</span><span><kbd>CLICK</kbd> BARRAGE</span><span><kbd>R</kbd> HEAVY</span><span><kbd>Q</kbd> TIME SKIP</span></div>
-    <div class="mobile-controls"><button data-mobile="move">MOVE</button><button data-mobile="barrage">ORA!</button><button data-mobile="heavy">HEAVY</button><button data-mobile="stand">STAND</button></div>
-    <div id="help-modal" class="modal hidden"><div class="modal-card"><button id="help-close" class="modal-close">×</button><span class="eyebrow">FIELD MANUAL</span><h2>HOW TO PLAY</h2><p>Move around the plaza and spawn characters from the panel. You can place spawns where your cursor points.</p><div class="help-grid"><b>W A S D</b><span>Move across the plaza</span><b>F</b><span>Summon / dismiss your Stand</span><b>Mouse click</b><span>Rapid punch barrage</span><b>R</b><span>Heavy finisher</span><b>Q</b><span>Time skip — blink forward</span><b>ESC</b><span>Release mouse / pause focus</span></div><p class="muted">A Stand user can roll one of three randomized abilities: ranged, power, or barrier. The aggression setting changes how NPCs behave.</p></div></div>
+    <div class="mobile-controls" aria-label="Touch controls">
+      <div class="move-control"><span class="control-caption">MOVE</span><div class="mobile-stick" id="mobile-stick" role="application" aria-label="Movement joystick"><i id="stick-knob"></i></div></div>
+      <div class="action-controls">
+        <button data-mobile="skip" aria-label="Time skip">SKIP <small>Q</small></button>
+        <button data-mobile="heavy" aria-label="Heavy finisher">HEAVY <small>R</small></button>
+        <button data-mobile="stand" aria-label="Summon or dismiss Stand">STAND <small>F</small></button>
+        <button data-mobile="barrage" aria-label="Hold for barrage">ORA! <small>HOLD</small></button>
+      </div>
+    </div>
+    <div id="help-modal" class="modal hidden"><div class="modal-card"><button id="help-close" class="modal-close">×</button><span class="eyebrow">FIELD MANUAL</span><h2>HOW TO PLAY</h2><p>Move around the plaza and spawn characters from the panel. You can place spawns where your cursor points.</p><div class="help-grid"><b>W A S D</b><span>Move across the plaza</span><b>F</b><span>Summon / dismiss your Stand</span><b>Mouse click</b><span>Rapid punch barrage</span><b>R</b><span>Heavy finisher</span><b>Q</b><span>Time skip — blink forward</span><b>ESC</b><span>Release mouse / pause focus</span></div><p class="muted">On phones, use the left joystick to move and the right buttons to fight. Hold ORA! for a continuous barrage; tap HEAVY, STAND, or SKIP for those abilities. Spawn buttons still let you place characters in the arena.</p><p class="muted">A Stand user can roll one of three randomized abilities: ranged, power, or barrier. The aggression setting changes how NPCs behave.</p></div></div>
   </div>
   <script type="module" src="game.js"></script>
 </body>
